@@ -77,18 +77,6 @@ The `mongodb` branch covers the following additional topics:
 
 
 Getting Started
----
-
-To get started with this project, clone the repository to your local machine and install the required dependencies:
-```
-git clone https://github.com/vittorioexp/NestJS-project-example.git
-
-cd NestJS-project-example
-
-docker-compose up -d
-
-npm install
-```
 
 Then rename the `.env.template` file to `.env` and, if necessary, edit it.
 
